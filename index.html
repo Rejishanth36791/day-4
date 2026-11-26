@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Prodmast-Reusable UI Components</title>
+
+  <!--Google Font-->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <!--Tailwind CSS v3 CDN-->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+          },
+          colors: {
+            canvas: '#F6F8F7',
+            forest: '#0B2A2B',
+            limecard: '#DCFFAD',
+          },
+        },
+      },
+    };
+  </script>
+</head>
+<body class="bg-canvas text-forest font-sans antialiased">
+
+  <div class="max-w-6xl mx-auto px-6 py-10">
+    <h1 class="text-2xl font-bold">Step 1 Ready: Setup, Fonts & Colors</h1>
+    <p class="text-sm text-forest/70 mt-1">
+      Canvas background, brand font, and custom colors are configured.
+    </p>
+  </div>
+
+</body>
+</html>
